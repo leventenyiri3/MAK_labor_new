@@ -1,0 +1,810 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.8.1)  25 SEP 2025 13:45
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**MAK-labor_Nyiri-Levente.tex
+(./MAK-labor_Nyiri-Levente.tex
+LaTeX2e <2025-06-01> patch level 1
+L3 programming layer <2025-07-20>
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@section=\count276
+\c@subsection=\count277
+\c@subsubsection=\count278
+\c@paragraph=\count279
+\c@subparagraph=\count280
+\c@figure=\count281
+\c@table=\count282
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2024/04/13 v1.2c Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen149
+\Gin@req@width=\dimen150
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2025/07/13 v25.11 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+\babel@savecnt=\count283
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2045.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2047.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2049.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2050.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2051.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2053.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2078.
+\U@D=\dimen151
+\l@unhyphenated=\language90
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count284
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/babel-hungarian/magyar.ldf
+Language: hungarian 2025/05/02 v1.5d Hungarian support for babel
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/babel/locale/hu/babel-hungarian.tex
+Package babel Info: Importing font and identification data for hungarian
+(babel)             from babel-hu.ini. Reported on input line 12.
+)
+Package babel Info: Making ` an active character on input line 2778.
+\c@footnote@add=\count285
+\c@footnote@ch=\count286
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2024/12/21 v2.1c Standard LaTeX package
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks18
+\inpenc@posthook=\toks19
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen152
+\captionmargin=\dimen153
+\caption@leftmargin=\dimen154
+\caption@rightmargin=\dimen155
+\caption@width=\dimen156
+\caption@indent=\dimen157
+\caption@parindent=\dimen158
+\caption@hangindent=\dimen159
+Package caption Info: Standard document class detected.
+Package caption Info: hungarian babel package is loaded.
+)
+\c@caption@flags=\count287
+\c@continuedfloat=\count288
+Package caption Info: hungarian babel package is loaded.
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/caption/subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count289
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count290
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/csquotes/csquotes.sty
+Package: csquotes 2024-04-04 v5.2o context-sensitive quotations (JAW)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count291
+)
+\csq@reset=\count292
+\csq@gtype=\count293
+\csq@glevel=\count294
+\csq@qlevel=\count295
+\csq@maxlvl=\count296
+\csq@tshold=\count297
+\csq@ltx@everypar=\toks20
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/csquotes/csquotes.def
+File: csquotes.def 2024-04-04 v5.2o csquotes generic definitions (JAW)
+)
+Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
+Package csquotes Info: ... configuration file loaded successfully.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/csquotes/csquotes.cfg
+File: csquotes.cfg 
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/biblatex.sty
+Package: biblatex 2025/07/10 v3.21 programmable bibliographies (PK/MW)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/logreq/logreq.sty
+Package: logreq 2010/08/04 v1.0 xml request logger
+\lrq@indent=\count298
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/logreq/logreq.def
+File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+\c@tabx@nest=\count299
+\c@listtotal=\count300
+\c@listcount=\count301
+\c@liststart=\count302
+\c@liststop=\count303
+\c@citecount=\count304
+\c@citetotal=\count305
+\c@multicitecount=\count306
+\c@multicitetotal=\count307
+\c@instcount=\count308
+\c@maxnames=\count309
+\c@minnames=\count310
+\c@maxitems=\count311
+\c@minitems=\count312
+\c@citecounter=\count313
+\c@maxcitecounter=\count314
+\c@savedcitecounter=\count315
+\c@uniquelist=\count316
+\c@uniquename=\count317
+\c@refsection=\count318
+\c@refsegment=\count319
+\c@maxextratitle=\count320
+\c@maxextratitleyear=\count321
+\c@maxextraname=\count322
+\c@maxextradate=\count323
+\c@maxextraalpha=\count324
+\c@abbrvpenalty=\count325
+\c@highnamepenalty=\count326
+\c@lownamepenalty=\count327
+\c@maxparens=\count328
+\c@parenlevel=\count329
+\blx@tempcnta=\count330
+\blx@tempcntb=\count331
+\blx@tempcntc=\count332
+\c@blx@maxsection=\count333
+\blx@maxsegment@0=\count334
+\blx@notetype=\count335
+\blx@parenlevel@text=\count336
+\blx@parenlevel@foot=\count337
+\blx@sectionciteorder@0=\count338
+\blx@sectionciteorderinternal@0=\count339
+\blx@entrysetcounter=\count340
+\blx@biblioinstance=\count341
+\labelnumberwidth=\skip51
+\labelalphawidth=\skip52
+\biblabelsep=\skip53
+\bibitemsep=\skip54
+\bibnamesep=\skip55
+\bibinitsep=\skip56
+\bibparsep=\skip57
+\bibhang=\skip58
+\blx@bcfin=\read3
+\blx@bcfout=\write3
+\blx@langwohyphens=\language91
+\c@mincomprange=\count342
+\c@maxcomprange=\count343
+\c@mincompwidth=\count344
+Package biblatex Info: Trying to load biblatex default data model...
+Package biblatex Info: ... file 'blx-dm.def' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/blx-dm.def
+File: blx-dm.def 2025/07/10 v3.21 biblatex datamodel (PK/MW)
+)
+Package biblatex Info: Trying to load biblatex style data model...
+Package biblatex Info: ... file 'ieee.dbx' not found.
+Package biblatex Info: Trying to load biblatex custom data model...
+Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
+\c@afterword=\count345
+\c@savedafterword=\count346
+\c@annotator=\count347
+\c@savedannotator=\count348
+\c@author=\count349
+\c@savedauthor=\count350
+\c@bookauthor=\count351
+\c@savedbookauthor=\count352
+\c@commentator=\count353
+\c@savedcommentator=\count354
+\c@editor=\count355
+\c@savededitor=\count356
+\c@editora=\count357
+\c@savededitora=\count358
+\c@editorb=\count359
+\c@savededitorb=\count360
+\c@editorc=\count361
+\c@savededitorc=\count362
+\c@foreword=\count363
+\c@savedforeword=\count364
+\c@holder=\count365
+\c@savedholder=\count366
+\c@introduction=\count367
+\c@savedintroduction=\count368
+\c@namea=\count369
+\c@savednamea=\count370
+\c@nameb=\count371
+\c@savednameb=\count372
+\c@namec=\count373
+\c@savednamec=\count374
+\c@translator=\count375
+\c@savedtranslator=\count376
+\c@shortauthor=\count377
+\c@savedshortauthor=\count378
+\c@shorteditor=\count379
+\c@savedshorteditor=\count380
+\c@labelname=\count381
+\c@savedlabelname=\count382
+\c@institution=\count383
+\c@savedinstitution=\count384
+\c@lista=\count385
+\c@savedlista=\count386
+\c@listb=\count387
+\c@savedlistb=\count388
+\c@listc=\count389
+\c@savedlistc=\count390
+\c@listd=\count391
+\c@savedlistd=\count392
+\c@liste=\count393
+\c@savedliste=\count394
+\c@listf=\count395
+\c@savedlistf=\count396
+\c@location=\count397
+\c@savedlocation=\count398
+\c@organization=\count399
+\c@savedorganization=\count400
+\c@origlocation=\count401
+\c@savedoriglocation=\count402
+\c@origpublisher=\count403
+\c@savedorigpublisher=\count404
+\c@publisher=\count405
+\c@savedpublisher=\count406
+\c@language=\count407
+\c@savedlanguage=\count408
+\c@origlanguage=\count409
+\c@savedoriglanguage=\count410
+\c@pageref=\count411
+\c@savedpageref=\count412
+\shorthandwidth=\skip59
+\shortjournalwidth=\skip60
+\shortserieswidth=\skip61
+\shorttitlewidth=\skip62
+\shortauthorwidth=\skip63
+\shorteditorwidth=\skip64
+\locallabelnumberwidth=\skip65
+\locallabelalphawidth=\skip66
+\localshorthandwidth=\skip67
+\localshortjournalwidth=\skip68
+\localshortserieswidth=\skip69
+\localshorttitlewidth=\skip70
+\localshortauthorwidth=\skip71
+\localshorteditorwidth=\skip72
+Package biblatex Info: Trying to load compatibility code...
+Package biblatex Info: ... file 'blx-compat.def' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/blx-compat.def
+File: blx-compat.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
+)
+Package biblatex Info: Trying to load generic definitions...
+Package biblatex Info: ... file 'biblatex.def' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/biblatex.def
+File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
+\c@textcitecount=\count413
+\c@textcitetotal=\count414
+\c@textcitemaxnames=\count415
+\c@biburlbigbreakpenalty=\count416
+\c@biburlbreakpenalty=\count417
+\c@biburlnumpenalty=\count418
+\c@biburlucpenalty=\count419
+\c@biburllcpenalty=\count420
+\biburlbigskip=\muskip18
+\biburlnumskip=\muskip19
+\biburlucskip=\muskip20
+\biburllcskip=\muskip21
+\c@smartand=\count421
+)
+Package biblatex Info: Trying to load bibliography style 'ieee'...
+Package biblatex Info: ... file 'ieee.bbx' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex-ieee/ieee.bbx
+File: ieee.bbx 2025-03-14 v1.4e biblatex bibliography style
+Package biblatex Info: Trying to load bibliography style 'numeric-comp'...
+Package biblatex Info: ... file 'numeric-comp.bbx' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/bbx/numeric-comp.bbx
+File: numeric-comp.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
+Package biblatex Info: Trying to load bibliography style 'numeric'...
+Package biblatex Info: ... file 'numeric.bbx' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/bbx/numeric.bbx
+File: numeric.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
+Package biblatex Info: Trying to load bibliography style 'standard'...
+Package biblatex Info: ... file 'standard.bbx' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/bbx/standard.bbx
+File: standard.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
+\c@bbx:relatedcount=\count422
+\c@bbx:relatedtotal=\count423
+)))
+
+Package biblatex Warning: Macro 'volume+number' undefined.
+(biblatex)                Using \newbibmacro.
+
+)
+Package biblatex Info: Trying to load citation style 'ieee'...
+Package biblatex Info: ... file 'ieee.cbx' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex-ieee/ieee.cbx
+File: ieee.cbx 2025-03-14 v1.4e biblatex citation style
+Package biblatex Info: Trying to load citation style 'numeric-verb'...
+Package biblatex Info: ... file 'numeric-verb.cbx' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/cbx/numeric-verb.cbx
+File: numeric-verb.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
+Package biblatex Info: Redefining '\cite'.
+Package biblatex Info: Redefining '\parencite'.
+Package biblatex Info: Redefining '\footcite'.
+Package biblatex Info: Redefining '\footcitetext'.
+Package biblatex Info: Redefining '\smartcite'.
+Package biblatex Info: Redefining '\textcite'.
+Package biblatex Info: Redefining '\supercite'.
+Package biblatex Info: Redefining '\parencites'.
+Package biblatex Info: Redefining '\smartcites'.
+Package biblatex Info: Redefining '\textcites'.
+))
+Package biblatex Info: Trying to load configuration file...
+Package biblatex Info: ... file 'biblatex.cfg' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/biblatex.cfg
+File: biblatex.cfg 
+)
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Document encoding is UTF8 ....
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2025-07-20 L3 programming layer (loader) 
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-06-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count424
+))
+Package biblatex Info: ... and expl3
+(biblatex)             2025-07-20 L3 programming layer (loader) 
+(biblatex)             is new enough (at least 2020/04/06),
+(biblatex)             setting 'casechanger=expl3'.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+Package: xparse 2024-08-16 L3 Experimental document command parser
+)
+Package: blx-case-expl3 2025/07/10 v3.21 expl3 case changing code for biblatex
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count425
+\lst@gtempboxa=\box53
+\lst@token=\toks21
+\lst@length=\count426
+\lst@currlwidth=\dimen160
+\lst@column=\count427
+\lst@pos=\count428
+\lst@lostspace=\dimen161
+\lst@width=\dimen162
+\lst@newlines=\count429
+\lst@lineno=\count430
+\lst@maxwidth=\dimen163
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstpatch.sty
+File: lstpatch.sty 2024/09/23 1.10c (Carsten Heinz)
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2024/09/23 1.10c (Carsten Heinz)
+\c@lstnumber=\count431
+\lst@skipnumbers=\count432
+\lst@framebox=\box54
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2024/09/23 1.10c listings configuration
+))
+Package: listings 2024/09/23 1.10c (Carsten Heinz)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/color.sty
+Package: color 2025/01/14 v1.3e Standard LaTeX Color (DPC)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: pdftex.def on input line 149.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+)
+Package csquotes Info: Checking for multilingual support...
+Package csquotes Info: ... found 'babel' package.
+Package csquotes Info: Adjusting default style.
+Package csquotes Info: Redefining alias 'default' -> 'hungarian'.
+ (./MAK-labor_Nyiri-Levente.aux)
+\openout1 = `MAK-labor_Nyiri-Levente.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+ (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count433
+\scratchdimen=\dimen164
+\scratchbox=\box55
+\nofMPsegments=\count434
+\nofMParguments=\count435
+\everyMPshowfont=\toks22
+\MPscratchCnt=\count436
+\MPscratchDim=\dimen165
+\MPnumerator=\count437
+\makeMPintoPDFobject=\count438
+\everyMPtoPDFconversion=\toks23
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: listings package is loaded.
+Package caption Info: End \AtBeginDocument code.
+Package biblatex Info: Trying to load language 'hungarian'...
+Package biblatex Info: ... file 'hungarian.lbx' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/lbx/hungarian.lbx
+File: hungarian.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
+Package biblatex Info: Trying to load language 'magyar' -> 'magyar-ieee'...
+Package biblatex Info: ... file 'magyar-ieee.lbx' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex-ieee/magyar-ieee.lbx
+File: magyar-ieee.lbx 
+Package biblatex Info: Trying to load language 'magyar'...
+Package biblatex Info: ... file 'magyar.lbx' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/lbx/magyar.lbx
+File: magyar.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
+))
+Package biblatex Info: Trying to load language 'magyar' -> 'magyar-ieee'...
+Package biblatex Info: ... file 'magyar-ieee.lbx' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex-ieee/magyar-ieee.lbx
+File: magyar-ieee.lbx 
+Package biblatex Info: Trying to load language 'magyar'...
+Package biblatex Info: ... file 'magyar.lbx' found.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/lbx/magyar.lbx
+File: magyar.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
+)))
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Automatic encoding selection.
+(biblatex)             Assuming data encoding 'utf8'.
+\openout3 = `MAK-labor_Nyiri-Levente.bcf'.
+
+Package biblatex Info: Trying to load bibliographic data...
+Package biblatex Info: ... file 'MAK-labor_Nyiri-Levente.bbl' not found.
+
+No file MAK-labor_Nyiri-Levente.bbl.
+Package biblatex Info: Reference section=0 on input line 42.
+Package biblatex Info: Reference segment=0 on input line 42.
+\c@lstlisting=\count439
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/article.cls
+LaTeX Info: Redefining \cal on input line 497.
+LaTeX Info: Redefining \mit on input line 498.
+)
+Package babel Info: 'hungarian' activates 'hungarian' shorthands.
+(babel)             Reported on input line 42.
+<./Pictures/BME.png, id=1, 523.2348pt x 168.1482pt>
+File: ./Pictures/BME.png Graphic file (type png)
+<use ./Pictures/BME.png>
+Package pdftex.def Info: ./Pictures/BME.png  used on input line 45.
+(pdftex.def)             Requested size: 390.0pt x 125.3334pt.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <14.4> on input line 48.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 48.
+
+
+[1
+
+
+{/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc} <./Pictures/BME.png>]
+<./Pictures/koax/koax-tablet.jpg, id=12, 1484.54625pt x 630.355pt>
+File: ./Pictures/koax/koax-tablet.jpg Graphic file (type jpg)
+<use ./Pictures/koax/koax-tablet.jpg>
+Package pdftex.def Info: ./Pictures/koax/koax-tablet.jpg  used on input line 60.
+(pdftex.def)             Requested size: 155.99762pt x 66.2325pt.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 63.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 63.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 63.
+<./Pictures/koax/IMG_20250915_151208454.jpg, id=13, 3083.52pt x 4095.3pt>
+File: ./Pictures/koax/IMG_20250915_151208454.jpg Graphic file (type jpg)
+<use ./Pictures/koax/IMG_20250915_151208454.jpg>
+Package pdftex.def Info: ./Pictures/koax/IMG_20250915_151208454.jpg  used on input line 67.
+(pdftex.def)             Requested size: 195.0pt x 258.95511pt.
+<./Pictures/koax/IMG_20250915_152150070.jpg, id=14, 4095.3pt x 3083.52pt>
+File: ./Pictures/koax/IMG_20250915_152150070.jpg Graphic file (type jpg)
+<use ./Pictures/koax/IMG_20250915_152150070.jpg>
+Package pdftex.def Info: ./Pictures/koax/IMG_20250915_152150070.jpg  used on input line 79.
+(pdftex.def)             Requested size: 390.0pt x 293.6432pt.
+
+
+[2 <./Pictures/koax/koax-tablet.jpg> <./Pictures/koax/IMG_20250915_151208454.jpg>]
+
+[3 <./Pictures/koax/IMG_20250915_152150070.jpg>]
+<./Pictures/koax/IMG_20250915_151831991.jpg, id=29, 3083.52pt x 4095.3pt>
+File: ./Pictures/koax/IMG_20250915_151831991.jpg Graphic file (type jpg)
+<use ./Pictures/koax/IMG_20250915_151831991.jpg>
+Package pdftex.def Info: ./Pictures/koax/IMG_20250915_151831991.jpg  used on input line 94.
+(pdftex.def)             Requested size: 350.99762pt x 466.16917pt.
+
+
+[4 <./Pictures/koax/IMG_20250915_151831991.jpg>]
+<./Pictures/koax/IMG_20250915_153119708.jpg, id=33, 4095.3pt x 3083.52pt>
+File: ./Pictures/koax/IMG_20250915_153119708.jpg Graphic file (type jpg)
+<use ./Pictures/koax/IMG_20250915_153119708.jpg>
+Package pdftex.def Info: ./Pictures/koax/IMG_20250915_153119708.jpg  used on input line 104.
+(pdftex.def)             Requested size: 390.0pt x 293.6432pt.
+
+
+[5 <./Pictures/koax/IMG_20250915_153119708.jpg>]
+<./Pictures/koax/IMG_20250915_162429381.jpg, id=38, 3083.52pt x 4095.3pt>
+File: ./Pictures/koax/IMG_20250915_162429381.jpg Graphic file (type jpg)
+<use ./Pictures/koax/IMG_20250915_162429381.jpg>
+Package pdftex.def Info: ./Pictures/koax/IMG_20250915_162429381.jpg  used on input line 123.
+(pdftex.def)             Requested size: 155.99762pt x 207.15158pt.
+
+Overfull \hbox (8.56593pt too wide) in paragraph at lines 120--127
+[]\T1/cmr/m/n/12 A 5[]. áb-rán lát-szik, hogy sza-ka-dás-sal le-zárt ká-bel ese-tén nagy-já-ból 9.75MHz-
+ []
+
+
+
+[6 <./Pictures/koax/IMG_20250915_162429381.jpg>]
+<./Pictures/koax/IMG_20250915_164823760.jpg, id=43, 3083.52pt x 4095.3pt>
+File: ./Pictures/koax/IMG_20250915_164823760.jpg Graphic file (type jpg)
+<use ./Pictures/koax/IMG_20250915_164823760.jpg>
+Package pdftex.def Info: ./Pictures/koax/IMG_20250915_164823760.jpg  used on input line 134.
+(pdftex.def)             Requested size: 155.99762pt x 207.15158pt.
+<./Pictures/koax/IMG_20250915_164537527.jpg, id=44, 3083.52pt x 4095.3pt>
+File: ./Pictures/koax/IMG_20250915_164537527.jpg Graphic file (type jpg)
+<use ./Pictures/koax/IMG_20250915_164537527.jpg>
+Package pdftex.def Info: ./Pictures/koax/IMG_20250915_164537527.jpg  used on input line 141.
+(pdftex.def)             Requested size: 155.99762pt x 207.15158pt.
+<./Pictures/koax/IMG_20250915_164512303.jpg, id=45, 4095.3pt x 3083.52pt>
+File: ./Pictures/koax/IMG_20250915_164512303.jpg Graphic file (type jpg)
+<use ./Pictures/koax/IMG_20250915_164512303.jpg>
+Package pdftex.def Info: ./Pictures/koax/IMG_20250915_164512303.jpg  used on input line 153.
+(pdftex.def)             Requested size: 155.99762pt x 117.43846pt.
+
+
+[7 <./Pictures/koax/IMG_20250915_164823760.jpg> <./Pictures/koax/IMG_20250915_164537527.jpg> <./Pictures/koax/IMG_20250915_164512303.jpg>]
+<./Pictures/koax/IMG_20250915_165015257.jpg, id=50, 3083.52pt x 4095.3pt>
+File: ./Pictures/koax/IMG_20250915_165015257.jpg Graphic file (type jpg)
+<use ./Pictures/koax/IMG_20250915_165015257.jpg>
+Package pdftex.def Info: ./Pictures/koax/IMG_20250915_165015257.jpg  used on input line 162.
+(pdftex.def)             Requested size: 155.99762pt x 207.15158pt.
+
+
+[8 <./Pictures/koax/IMG_20250915_165015257.jpg>]
+<./Pictures/erosito/IMG_20250922_142249667.jpg, id=54, 4095.3pt x 3083.52pt>
+File: ./Pictures/erosito/IMG_20250922_142249667.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_142249667.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_142249667.jpg  used on input line 182.
+(pdftex.def)             Requested size: 234.00238pt x 176.15768pt.
+
+
+[9 <./Pictures/erosito/IMG_20250922_142249667.jpg>]
+<./Pictures/erosito/IMG_20250922_150657582.jpg, id=58, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_150657582.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_150657582.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_150657582.jpg  used on input line 194.
+(pdftex.def)             Requested size: 105.30035pt x 139.85075pt.
+<./Pictures/erosito/IMG_20250922_143223593.jpg, id=59, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_143223593.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_143223593.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_143223593.jpg  used on input line 201.
+(pdftex.def)             Requested size: 105.30035pt x 139.85075pt.
+<./Pictures/erosito/IMG_20250922_152101906.jpg, id=60, 4095.3pt x 3083.52pt>
+File: ./Pictures/erosito/IMG_20250922_152101906.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_152101906.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_152101906.jpg  used on input line 217.
+(pdftex.def)             Requested size: 105.30035pt x 79.28036pt.
+<./Pictures/erosito/IMG_20250922_152129250.jpg, id=61, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_152129250.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_152129250.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_152129250.jpg  used on input line 224.
+(pdftex.def)             Requested size: 105.30035pt x 139.85075pt.
+
+
+[10 <./Pictures/erosito/IMG_20250922_150657582.jpg> <./Pictures/erosito/IMG_20250922_143223593.jpg> <./Pictures/erosito/IMG_20250922_152101906.jpg> <./Pictures/erosito/IMG_20250922_152129250.jpg>]
+<./Pictures/erosito/IMG_20250922_152542574.jpg, id=65, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_152542574.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_152542574.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_152542574.jpg  used on input line 240.
+(pdftex.def)             Requested size: 105.30035pt x 139.85075pt.
+File: ./Pictures/erosito/IMG_20250922_152129250.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_152129250.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_152129250.jpg  used on input line 247.
+(pdftex.def)             Requested size: 105.30035pt x 139.85075pt.
+<./Pictures/erosito/IMG_20250922_153718423.jpg, id=66, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_153718423.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_153718423.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_153718423.jpg  used on input line 260.
+(pdftex.def)             Requested size: 136.50238pt x 181.28107pt.
+<./Pictures/erosito/IMG_20250922_153813132.jpg, id=67, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_153813132.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_153813132.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_153813132.jpg  used on input line 272.
+(pdftex.def)             Requested size: 105.30035pt x 139.85075pt.
+<./Pictures/erosito/IMG_20250922_154551128.jpg, id=68, 4095.3pt x 3083.52pt>
+File: ./Pictures/erosito/IMG_20250922_154551128.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_154551128.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_154551128.jpg  used on input line 279.
+(pdftex.def)             Requested size: 140.39958pt x 105.6758pt.
+<./Pictures/erosito/IMG_20250922_155108947.jpg, id=69, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_155108947.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_155108947.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_155108947.jpg  used on input line 290.
+(pdftex.def)             Requested size: 105.30035pt x 139.85075pt.
+<./Pictures/erosito/IMG_20250922_155130492.jpg, id=70, 4095.3pt x 3083.52pt>
+File: ./Pictures/erosito/IMG_20250922_155130492.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_155130492.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_155130492.jpg  used on input line 297.
+(pdftex.def)             Requested size: 140.39958pt x 105.6758pt.
+
+
+[11 <./Pictures/erosito/IMG_20250922_152542574.jpg> <./Pictures/erosito/IMG_20250922_153718423.jpg>]
+Overfull \hbox (6.68643pt too wide) in paragraph at lines 307--308
+\T1/cmr/m/n/12 Itt egy 2400MHz-s BPF-et mér-tünk, a cen-ter frek-ven-ci-át be-ál-lí-tot-tuk 2.45GHz-
+ []
+
+<./Pictures/erosito/IMG_20250922_161508098.jpg, id=74, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_161508098.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_161508098.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_161508098.jpg  used on input line 311.
+(pdftex.def)             Requested size: 234.00238pt x 310.75862pt.
+<./Pictures/erosito/IMG_20250922_161913968.jpg, id=75, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_161913968.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_161913968.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_161913968.jpg  used on input line 321.
+(pdftex.def)             Requested size: 117.00119pt x 155.34807pt.
+<./Pictures/erosito/IMG_20250922_162013294.jpg, id=76, 4095.3pt x 3083.52pt>
+File: ./Pictures/erosito/IMG_20250922_162013294.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_162013294.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_162013294.jpg  used on input line 328.
+(pdftex.def)             Requested size: 117.00119pt x 88.07884pt.
+<./Pictures/erosito/IMG_20250922_163014469.jpg, id=77, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_163014469.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_163014469.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_163014469.jpg  used on input line 336.
+(pdftex.def)             Requested size: 117.00119pt x 155.34807pt.
+File: ./Pictures/erosito/IMG_20250922_163014469.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_163014469.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_163014469.jpg  used on input line 349.
+(pdftex.def)             Requested size: 175.49881pt x 233.08458pt.
+<./Pictures/erosito/IMG_20250922_163354148.jpg, id=78, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_163354148.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_163354148.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_163354148.jpg  used on input line 356.
+(pdftex.def)             Requested size: 175.49881pt x 233.08458pt.
+
+
+[12 <./Pictures/erosito/IMG_20250922_153813132.jpg> <./Pictures/erosito/IMG_20250922_154551128.jpg> <./Pictures/erosito/IMG_20250922_155108947.jpg> <./Pictures/erosito/IMG_20250922_155130492.jpg>]
+
+[13 <./Pictures/erosito/IMG_20250922_161508098.jpg>]
+<./Pictures/erosito/IMG_20250922_164427554.jpg, id=86, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_164427554.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_164427554.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_164427554.jpg  used on input line 369.
+(pdftex.def)             Requested size: 234.00238pt x 310.75862pt.
+
+Overfull \hbox (2.86884pt too wide) in paragraph at lines 365--373
+\T1/cmr/m/n/12 Itt egy 16MHz-s BPF-et mér-tünk. El®-ször a ge-ne-rá-to-ron be-ál-lí-tot-tunk 16MHz
+ []
+
+
+Overfull \vbox (0.8807pt too high) has occurred while \output is active []
+
+
+
+[14 <./Pictures/erosito/IMG_20250922_161913968.jpg> <./Pictures/erosito/IMG_20250922_162013294.jpg> <./Pictures/erosito/IMG_20250922_163014469.jpg> <./Pictures/erosito/IMG_20250922_163354148.jpg>]
+<./Pictures/erosito/IMG_20250922_165706200.jpg, id=90, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_165706200.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_165706200.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_165706200.jpg  used on input line 384.
+(pdftex.def)             Requested size: 175.49881pt x 233.08458pt.
+<./Pictures/erosito/IMG_20250922_165907409.jpg, id=91, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_165907409.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_165907409.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_165907409.jpg  used on input line 391.
+(pdftex.def)             Requested size: 175.49881pt x 233.08458pt.
+<./Pictures/erosito/IMG_20250922_170058938.jpg, id=92, 4095.3pt x 3083.52pt>
+File: ./Pictures/erosito/IMG_20250922_170058938.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_170058938.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_170058938.jpg  used on input line 402.
+(pdftex.def)             Requested size: 175.49881pt x 132.11827pt.
+<./Pictures/erosito/IMG_20250922_170032265.jpg, id=93, 4095.3pt x 3083.52pt>
+File: ./Pictures/erosito/IMG_20250922_170032265.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_170032265.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_170032265.jpg  used on input line 409.
+(pdftex.def)             Requested size: 175.49881pt x 132.11827pt.
+
+
+[15 <./Pictures/erosito/IMG_20250922_164427554.jpg>]
+
+[16 <./Pictures/erosito/IMG_20250922_165706200.jpg> <./Pictures/erosito/IMG_20250922_165907409.jpg> <./Pictures/erosito/IMG_20250922_170058938.jpg> <./Pictures/erosito/IMG_20250922_170032265.jpg>]
+<./Pictures/erosito/IMG_20250922_170951349.jpg, id=100, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_170951349.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_170951349.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_170951349.jpg  used on input line 425.
+(pdftex.def)             Requested size: 234.00238pt x 310.75862pt.
+<./Pictures/erosito/IMG_20250922_171057510.jpg, id=101, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_171057510.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_171057510.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_171057510.jpg  used on input line 433.
+(pdftex.def)             Requested size: 155.99762pt x 207.15158pt.
+<./Pictures/erosito/IMG_20250922_171311952.jpg, id=102, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_171311952.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_171311952.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_171311952.jpg  used on input line 444.
+(pdftex.def)             Requested size: 175.49881pt x 233.08458pt.
+<./Pictures/erosito/IMG_20250922_171151175.jpg, id=103, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_171151175.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_171151175.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_171151175.jpg  used on input line 451.
+(pdftex.def)             Requested size: 175.49881pt x 233.08458pt.
+<./Pictures/erosito/IMG_20250922_171411015.jpg, id=104, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_171411015.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_171411015.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_171411015.jpg  used on input line 463.
+(pdftex.def)             Requested size: 175.49881pt x 233.08458pt.
+<./Pictures/erosito/IMG_20250922_171450675.jpg, id=105, 3083.52pt x 4095.3pt>
+File: ./Pictures/erosito/IMG_20250922_171450675.jpg Graphic file (type jpg)
+<use ./Pictures/erosito/IMG_20250922_171450675.jpg>
+Package pdftex.def Info: ./Pictures/erosito/IMG_20250922_171450675.jpg  used on input line 470.
+(pdftex.def)             Requested size: 175.49881pt x 233.08458pt.
+
+
+[17 <./Pictures/erosito/IMG_20250922_170951349.jpg>]
+
+LaTeX Warning: Text page 18 contains only floats.
+
+
+
+[18 <./Pictures/erosito/IMG_20250922_171057510.jpg> <./Pictures/erosito/IMG_20250922_171311952.jpg> <./Pictures/erosito/IMG_20250922_171151175.jpg>]
+
+[19 <./Pictures/erosito/IMG_20250922_171411015.jpg> <./Pictures/erosito/IMG_20250922_171450675.jpg>] (./MAK-labor_Nyiri-Levente.aux)
+ ***********
+LaTeX2e <2025-06-01> patch level 1
+L3 programming layer <2025-07-20>
+ ***********
+Package logreq Info: Writing requests to 'MAK-labor_Nyiri-Levente.run.xml'.
+\openout1 = `MAK-labor_Nyiri-Levente.run.xml'.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 15636 strings out of 467801
+ 300693 string characters out of 5431917
+ 1129035 words of memory out of 5000000
+ 44138 multiletter control sequences out of 15000+600000
+ 635867 words of font info for 59 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 63i,9n,66p,712b,2405s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm2074.pfb>
+Output written on MAK-labor_Nyiri-Levente.pdf (19 pages, 110734451 bytes).
+PDF statistics:
+ 172 PDF objects out of 1000 (max. 8388607)
+ 85 compressed objects within 1 object stream
+ 0 named destinations out of 1000 (max. 500000)
+ 191 words of extra memory for PDF output out of 10000 (max. 10000000)
+

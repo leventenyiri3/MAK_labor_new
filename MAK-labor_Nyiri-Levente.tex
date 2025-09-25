@@ -1,0 +1,485 @@
+\documentclass[12pt, letterpaper, a4paper]{article}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage[hungarian]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{csquotes}
+\graphicspath{{./Pictures/}{./Pictures/koax}{./Pictures/erosito}}
+\usepackage[
+    style=ieee,
+  ]{biblatex}
+\addbibresource{szakgyak.bib}
+
+\usepackage{listings}
+\usepackage{color}
+
+\definecolor{dkgreen}{rgb}{0,0.6,0}
+\definecolor{gray}{rgb}{0.5,0.5,0.5}
+\definecolor{mauve}{rgb}{0.58,0,0.82}
+
+\lstset{frame=tb,
+  language=Bash,
+  aboveskip=3mm,
+  belowskip=3mm,
+  showstringspaces=false,
+  columns=flexible,
+  basicstyle={\small\ttfamily},
+  numbers=none,
+  numberstyle=\tiny\color{gray},
+  keywordstyle=\color{blue},
+  commentstyle=\color{dkgreen},
+  stringstyle=\color{mauve},
+  breaklines=true,
+  breakatwhitespace=true,
+  tabsize=2
+}
+\title{Mikrohullámú áramkörök laboratórium}
+\author{Nyiri Levente}
+\date{2025 Augusztus}
+\begin{document}
+\begin{figure}
+  \centering
+  \includegraphics[width=\textwidth]{BME.png}
+\end{figure}
+\selectlanguage{hungarian}
+\maketitle
+
+\newpage
+
+\section{Koaxiális kábel}
+\subsection{Oszcilloszkóp}
+A mérés célja egy koaxiális kábel rövidülési tényezőjének megállapítása egy elem, ellenállás és oszcilloszkóp segítségével. A mérési elrendezés és megvalósítása a \ref{fig:meres-scope}. ábrán látható.
+
+\begin{figure}[ht]
+     \centering
+     \begin{subfigure}[c]{0.4\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{koax-tablet.jpg}
+         \caption{Kapcsolási rajz}
+         \label{fig:tablet-koax}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.5\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{IMG_20250915_151208454.jpg}
+         \caption{Mérés valóságban}
+         \label{fig:osc-koax}
+     \end{subfigure}
+        \caption{Mérési elrendezés és megvalósítás}
+        \label{fig:meres-scope}
+\end{figure}
+
+Megmértük az elem feszültségét az oszcilloszkóp measure funkciójával, ez 1.4 V-nak adódott, tehát a trigger feszültséget 700mV-ra állítottuk. A probe előosztását 10:1-ről visszavettük 1:1-re. Egy T-elosztót raktunk az egyik csatornára, ehhez csatlakoztattuk a szakadással lezárt (szabadon hagyott) koaxiális kábelt, a másik pontjához pedig az elem pozitív terminálját az ellenálláson keresztül hozzáérintettük. A negatív terminálját valamelyik csatorna földjéhez tartottuk. Az ennek a hatására megjelenő jelalakot a \ref{fig:lepcsos-osc}. ábrán láthatjuk.
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=\textwidth]{IMG_20250915_152150070.jpg}
+  \caption{Lépcsős jelalak}
+  \label{fig:lepcsos-osc}
+\end{figure}
+
+Erről kurzorok segítségével meghatároztuk az alsó lépcsőfok hosszát, ez 50.5 ns-nak adódott.
+Miután egy centi segítségével meghatároztuk a kábel hosszát, már adott volt minden adat a rövidülési tényező kiszámításához.
+
+\[2*l = c*k*\tau  => k= \frac{2*l}{c*tau} = \frac{2*6}{3*10^8 * 50.5 * 10^{-9}} = 0.792 \]
+Tehát \(k= 79.2 \%\) .
+
+\newpage
+
+\begin{figure}[hbt!]
+  \centering
+  \includegraphics[width=0.9\textwidth]{IMG_20250915_151831991.jpg}
+  \caption{Kábelhossz mérés}
+  \label{fig:kabelhossz}
+\end{figure}
+
+\newpage
+Vertikális kurzorok segítségével megmértük a lépcsőknek az amplitúdóját is, mivel ezeknek az arányából meg tudjuk határozni a hullámimpedanciát is. 
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=\textwidth]{IMG_20250915_153119708.jpg}
+  \caption{Vertikális kurzorok}
+  \label{fig:amplitudo-lepcso}
+\end{figure}
+
+\[\frac{U_1}{U_2} = \frac{Z_0}{Z_0 + Z_L} => Z_0 = \frac{U_1 * Z_L}{U_2 - U_1} = \frac{0.722 * 50}{1.5186-0.722} = 45.32 \Omega \]
+
+\newpage
+\subsection{Vector network analyzer}
+A mérés második részében szintén egy koaxiális kábel rövidülési tényezőjét mértük meg, ezúttal egy VNA segítségével.
+Az a gondolat, hogy azon a frekvencián, ahol a hullámhossz a kábel hosszának az \(\frac{1}{4}\)-nek felel meg, ott a szakadás rövidzárba fog átalakulni, a rövidzár pedig szakadásba. Ezt kihasználva meg tudjuk találni ezt a pontot.
+
+Tudjuk, hogy a kábel nagyjábol 6 méter hosszú, tehát \(\frac{c}{\lambda} = \frac{3*10^8}{4*6} = 12.5 * 10^6 => \) 3-30MHz között kell sweepelnünk.
+
+Először be kell kalibrálni a VNA-t. Ehhet beállítjuk a start és end pontokat 3 és 30 MHz-re, majd a calibrate menüpontra nyomunk. Először ráhelyezzük a szakadás lezárást, majd bepipáljuk az OPEN-t, majd az \(50\Omega\)-t és a LOAD-ot, a rövidzárat és a SHORT-ot, ISOLN-nél szadon hagyjuk, majd a THRU-nál összekötjük a két portot.
+
+A \ref{fig:szakadas-kalibralas}. ábrán látszik, hogy szakadással lezárt kábel esetén nagyjából 9.75MHz-nál látunk szakadást a smith diagrammon, szóval beállítjuk a VNA-n a center frekvenciának a 9.75MHz-t 1MHz spannal, és újra mérünk.
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=0.4\textwidth]{IMG_20250915_162429381.jpg}
+  \caption{Center frekvencia keresése}
+  \label{fig:szakadas-kalibralas}
+\end{figure}
+\newpage
+Ahogy az a \ref{fig:szakadas-rovidzar-koax}. ábrán látszik, szakadásnál és rövidzárnál a várt eredményt tapasztaltuk, és megállapítottuk, hogy a \(\frac{\lambda}{4}\)-hullámhosszhoz tartozó frekvenciánk a 9.66MHz.
+
+\begin{figure}[ht]
+     \centering
+     \begin{subfigure}[c]{0.4\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{IMG_20250915_164823760.jpg}
+         \caption{Rövidzár->Szakadás}
+         \label{fig:rovidzar-szakadas}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.4\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{IMG_20250915_164537527.jpg}
+         \caption{Szakadás->Rövidzár}
+         \label{fig:szakadas-rovidzar}
+     \end{subfigure}
+        \caption{Mérési elrendezés és megvalósítás}
+        \label{fig:szakadas-rovidzar-koax}
+\end{figure}
+
+Amikor \(50\Omega\)-al zártuk le a kábelt, akkor viszont azt tapasztaltuk, hogy a VNA \(112.5\Omega\)-t lát, ebből pedig arra következtethettünk, hogy a kábelünk hullámimpedanciája \(\sqrt{112*50} = 75\Omega\).
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=0.4\textwidth]{IMG_20250915_164512303.jpg}
+  \caption{\(50\Omega\)-os lezárás}
+  \label{fig:koax-50-ohm}
+\end{figure}
+\newpage
+
+Megmértük a kábelt centivel is, majd mért hullámhosszból is kiszámoltuk ami adódott. Centivel 6.225 métert mértünk, hullámhosszból pedig 7.7625-öt.
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=0.4\textwidth]{IMG_20250915_165015257.jpg}
+  \caption{VNA koax kábel mérés}
+  \label{fig:koax-vna-centi}
+\end{figure}
+
+\[\lambda = \frac{c}{f} = \frac{3*10^8}{9.66*10^6} = 31.05 => \frac{31.05}{4} = 7.7625 \]
+\[k=\frac{6.225}{7.7625}=0.802\]
+
+\newpage
+\section{Analóg szűrők}
+Analóg szűrők átvitelének, vagyis \(S_{21}\) paraméterének mérése volt a feladat. VNA-val mértünk két szűrőt, majd spektrum analizátorral, vector signal generator-al és signal analyzer-el és RF communications test set-el.
+
+\subsection{VNA}
+Be kell állítanunk a center frekvenciát az áteresztő tartomány közepére, majd megmérni a 3dB és 20dB-s sávszélességet. Az első szűrőre rá volt írva, hogy VHF, tippre 150MHz-t állítottunk először. Amikor elkezdtünk kalibrálni több kábelről is kiderült, hogy kontakthibás, majd sikerült szerezni két megfelelőt. A kalibrálást azon a kábelen végeztük el, amelyet a méréshez használtunk, a THRU mérésnél pedig a hernyón keresztül kötöttük a másik kábelhez.
+
+Egy másfél portos VNA-t használtunk tehát csak \(S_{21}\)-et tud mérni, \(S_{12}\)-t nem. Ahol a CH1 logmam ~0dB ott van az áteresztő tartományunk. 
+
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=0.6\textwidth]{IMG_20250922_142249667.jpg}
+  \caption{VNA VHF BPF és kalibráló szett}
+  \label{fig:vna-vhf-bpf}
+\end{figure}
+\newpage
+A THRU kalibrálás a \ref{fig:thru-hernyo}. ábrán látható.
+
+
+\begin{figure}[ht]
+     \centering
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=0.6\textwidth]{IMG_20250922_150657582.jpg}
+       \caption{THRU kalibrálás}
+       \label{fig:thru-hernyo}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=0.6\textwidth]{IMG_20250922_143223593.jpg}
+       \caption{Kontaktos kábel}
+       \label{fig:kontaktos-kabel-vna}
+     \end{subfigure}
+        \caption{Kábel és kalibrálás}
+        \label{fig:kabel-kalibralas-vna}
+\end{figure}
+
+Amikor felfele mozdulunk frekvenciában, hogy megkeressük azt a pontot ahol -20dB az átvitel, azt +20dB-s pontnak fogom hívni, azt, ahol az áteresztő sávtól a kisebb frekvencia felé mozdulunk el ugyanezzel a szándékkaé, azt -20dB-s-nek. A 3dB-es sávszélesség meghatározásához hasonlóan.
+
+A szűrőnk -20dB és +20dB pontjai a \ref{fig:elso-szuro-20dB}. ábrán látható.
+
+\begin{figure}[ht]
+     \centering
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=0.6\textwidth]{IMG_20250922_152101906.jpg}
+       \caption{VHF -20dB}
+       \label{fig:vhf--20}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=0.6\textwidth]{IMG_20250922_152129250.jpg}
+       \caption{VHF +20dB}
+       \label{fig:vhf-+20}
+     \end{subfigure}
+        \caption{VHF 20dB sávszélesség}
+        \label{fig:elso-szuro-20dB}
+\end{figure}
+
+20dB sávszélesség : \(154-137=17\) MHz
+\newpage
+A +-3dB pontok a \ref{fig:elso-szuro-3dB}. ábrán vannak.
+
+\begin{figure}[ht]
+     \centering
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=0.6\textwidth]{IMG_20250922_152542574.jpg}
+       \caption{VHF -3dB}
+       \label{fig:vhf-3}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=0.6\textwidth]{IMG_20250922_152129250.jpg}
+       \caption{VHF +3dB}
+       \label{fig:vhf-+3}
+     \end{subfigure}
+        \caption{VHF 3dB sávszélesség}
+        \label{fig:elso-szuro-3dB}
+\end{figure}
+3dB sávszélesség: \(148-140=8\) MHz
+
+Ugyanezt végigcsináltuk egy másik szűrővel is, aminek 434MHz-n volt az áteresztő tartományának a közepe.
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=0.35\textwidth]{IMG_20250922_153718423.jpg}
+  \caption{Másik szűrő}
+  \label{fig:masik-szuro}
+\end{figure}
+20dB sávszélesség : \(479-340 = 139\) MHz
+
+3dB sávszélesség : \(444.6-434 = 10.6\) MHz
+
+\begin{figure}[hbt!]
+     \centering
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=0.6\textwidth]{IMG_20250922_153813132.jpg}
+       \caption{+20dB}
+       \label{fig:+20}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=0.8\textwidth]{IMG_20250922_154551128.jpg}
+       \caption{-20dB}
+       \label{fig:-20}
+     \end{subfigure}
+        \caption{Másik szűrő 20dB sávszélesség}
+        \label{fig:masik-szuro-20dB}
+\end{figure}
+\begin{figure}[hbt!]
+     \centering
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=0.6\textwidth]{IMG_20250922_155108947.jpg}
+       \caption{+3dB}
+       \label{fig:+3}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=0.8\textwidth]{IMG_20250922_155130492.jpg}
+       \caption{-3dB}
+       \label{fig:-3}
+     \end{subfigure}
+        \caption{Másik szűrő 3dB sávszélesség}
+        \label{fig:masik-szuro-3dB}
+\end{figure}
+
+\newpage
+\subsection{Spektrum analizátor}
+Itt egy 2400MHz-s BPF-et mértünk, a center frekvenciát beállítottuk 2.45GHz-re. A start-ot 1.8GHz-re, az end frekvenciát 3GHz-re.
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=0.6\textwidth]{IMG_20250922_161508098.jpg}
+  \caption{Spektrum analizátor SMA kábel mérés}
+  \label{fig:spektrum-analyzer-sma}
+\end{figure}
+Először megmértük az SMA kábel beiktatási csillapítását, hogy tudjuk mennyivel kell offsetelni a mért értékeket. Ez -6.8dBm-nek adódott.
+A 3dB-s sávszélesség a \ref{fig:spektrum-an-savszelesseg-3dB}. ábrán látható, de ebből még le kell vonni a beiktatási csillapítást, tehát a sáváteresztő tartományban \(-10.7+6.8=-3.9dB\) az átvitel, és ehhez képest keressük a +-3dB-s pontokat. \(2.769-2.226 = 0.543GHz = 543MHz\)
+\begin{figure}[hbt!]
+     \centering
+     \begin{subfigure}[c]{0.3\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_161913968.jpg}
+       \caption{Sáv közepe}
+       \label{fig:spektrum-an-szuro-kozep}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.3\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_162013294.jpg}
+       \caption{+3dB}
+       \label{fig:spektrum-an-+3dB}
+     \end{subfigure}
+     \hfill
+     \centering
+     \begin{subfigure}[c]{0.3\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_163014469.jpg}
+       \caption{-3dB}
+       \label{fig:spektrum-an--3dB}
+     \end{subfigure}
+        \caption{Spektrum analizátor 3dB sávszélesség}
+        \label{fig:spektrum-an-savszelesseg-3dB}
+\end{figure}
+A 20dB sávszélességre a +20-as értéket nem tudtuk megmérni a műszer korlátai miatt, a sáváteresztő tartomány fölött a -14.3dB-s pontig tudtunk elmenni.
+A 20dB sávszélességre így közelítőleg \(2.991-2.04 = 0.951\) GHz.
+\begin{figure}[hbt!]
+     \centering
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_163014469.jpg}
+       \caption{-20dB}
+       \label{fig:spektrum-an--20dB}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_163354148.jpg}
+       \caption{+20dB}
+       \label{fig:spektrum-an-+20dB}
+     \end{subfigure}
+        \caption{Spektrum analizátor 20dB sávszélesség}
+        \label{fig:spektrum-an-savszelesseg-20dB}
+\end{figure}
+\newpage
+\subsection{Vector signal generátor és signal analyzer}
+Itt egy 16MHz-s BPF-et mértünk. 
+Először a generátoron beállítottunk 16MHz center frekvenciát és 30dBm jelszintet, majd bekapcsoltuk az RF out-ot. A signal analyzeren -30.06dBm jelszintet láttunk amikor csak a kábellel kötöttük össze őket, tehát a beiktatási csillapítás \(30.06-30=0.06\)dBm. 
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=0.6\textwidth]{IMG_20250922_164427554.jpg}
+  \caption{Kábel beiktatási csillapítás}
+  \label{fig:vsg-kabel-beikt}
+\end{figure}
+
+A signal analyzeren megnyomtuk a max-hold-ot, majd a generátorral végig görgettük a frekvenciatartományon amíg átereszteni látszott. Ezután hozzátársítottunk ehhez a trace-hez egy markert, és bejelöltük a +-3dB és +-20dB pontokat. Az áteresztő tartomány közepén -36.1dB volt az átvitel.
+
+A 3dB sávszélesség : \(17.071-14.929 = 2.142\) MHz
+
+A 20dB sávszélesség : \(18.663-13.656 = 5.007\) MHz
+
+\begin{figure}[hbt!]
+     \centering
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_165706200.jpg}
+       \caption{-3dB}
+       \label{fig:vsg--3dB}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_165907409.jpg}
+       \caption{+3dB}
+       \label{fig:vsg-+3dB}
+     \end{subfigure}
+        \caption{VSG 3dB sávszélesség}
+        \label{fig:vsg-savszelesseg-3dB}
+\end{figure}
+\begin{figure}[hbt!]
+     \centering
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_170058938.jpg}
+       \caption{-20dB}
+       \label{fig:vsg--20dB}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_170032265.jpg}
+       \caption{+20dB}
+       \label{fig:vsg-+20dB}
+     \end{subfigure}
+        \caption{VSG 20dB sávszélesség}
+        \label{fig:vsg-savszelesseg-20dB}
+\end{figure}
+\newpage
+\subsection{RF communications test set}
+
+Egy 434MHz BPF-et mértünk. Először a controls RF menüben az inputot antennára állítottuk. Spec an -> controls: Track.
+Center frequency = 434MHz, span = 40MHz. RF gen menüben az FM modulációt kivettük. 
+
+A kábel + generátor beiktatási csillapítása -19.7dBm.
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=0.6\textwidth]{IMG_20250922_170951349.jpg}
+  \caption{RF communications test set beiktatási csillapítás}
+  \label{fig:rf-com-test-set-beikt}
+\end{figure}
+
+Az áteresztősáv közepén az átvitel \(-21.91+19.7 = -2.21\)dBm.
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=0.4\textwidth]{IMG_20250922_171057510.jpg}
+  \caption{Áteresztő sáv}
+  \label{fig:rf-com-test-atereszto}
+\end{figure}
+
+A markerekkel megkerestük a +-3dB és +-20dB-s pontokat.
+
+\begin{figure}[hbt!]
+     \centering
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_171311952.jpg}
+       \caption{-3dB}
+       \label{fig:rf-com-test--3dB}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_171151175.jpg}
+       \caption{+3dB}
+       \label{fig:rf-com-test-+3dB}
+     \end{subfigure}
+        \caption{RF-com-test 3dB sávszélesség}
+        \label{fig:rf-com-test-savszelesseg-3dB}
+\end{figure}
+
+\begin{figure}[hbt!]
+     \centering
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_171411015.jpg}
+       \caption{-20dB}
+       \label{fig:rf-com-test--20dB}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[c]{0.45\textwidth}
+       \centering
+       \includegraphics[width=\textwidth]{IMG_20250922_171450675.jpg}
+       \caption{+20dB}
+       \label{fig:rf-com-test-+20dB}
+     \end{subfigure}
+        \caption{RF-com-test 20dB sávszélesség}
+        \label{fig:rf-com-test-savszelesseg-20dB}
+\end{figure}
+
+3dB-s sávszélesség : \(437.56-429.96 = 7.6\) MHz
+
+20dB-s sávszélesség: \(439.96-428.8 = 11.16\) MHz
+\newpage
+\section{Következő mérés}
+
+\end{document}
+
